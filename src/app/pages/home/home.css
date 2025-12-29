@@ -1,0 +1,18 @@
+.service-page {
+  margin: 40px 0;
+  background-color: #f8f9fa;
+}
+
+.service-page h2 {
+  font-weight: 600;
+}
+
+.service-page p {
+  color: var(--text-gray);
+  line-height: 1.6;
+}
+
+.card-img-top {
+  height: 400px;
+  object-fit: cover;
+}

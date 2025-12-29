@@ -1,0 +1,17 @@
+.contact-page h2 {
+  font-weight: 600;
+}
+
+.contact-page p {
+  color: #555;
+}
+
+.contact-page .form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.1rem rgba(241, 241, 243, 0.752);
+}
+
+.contact-page button {
+  background-color: var(--primary-color);
+  border: none;
+}

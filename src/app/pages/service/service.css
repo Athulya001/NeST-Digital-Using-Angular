@@ -1,0 +1,38 @@
+/* ===== GLOBAL SERVICE CARD STYLES ===== */
+
+.card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Image uniformity */
+.card-img-top {
+  height: 230px;
+  object-fit: cover;
+}
+
+/* Title styling */
+.card-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 0.4px;
+}
+
+/* Remove link underline */
+a.text-decoration-none:hover {
+  text-decoration: none;
+}
+
+/* Click animation */
+.card:active {
+  transform: scale(0.97);
+}

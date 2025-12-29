@@ -1,0 +1,33 @@
+/* ===== FOOTER STYLES (GLOBAL) ===== */
+
+.footer {
+  background-color: #1f2937;      /* Dark modern background */
+  color: #f9fafb;                 /* Light text */
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* Footer links */
+.footer a {
+  color: #93c5fd;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Horizontal line */
+.footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive alignment fix */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+}

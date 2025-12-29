@@ -1,0 +1,45 @@
+
+/* NAVBAR */
+.navbar {
+    background-color: #2f3f8f !important;
+    padding: 15px 0;
+}
+
+.navbar-brand img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* NAV LINKS */
+.navbar .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #dcdcdc !important;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+    background-color: #ffffff;
+    color: #1f2f6b !important;
+    padding: 8px 22px;
+    border-radius: 25px;
+    font-weight: 600;
+    border: none;
+}
+
+.contact-btn:hover {
+    background-color: #e6e6e6;
+}
+
+/* FOOTER (SAME COLOR AS NAVBAR) */
+.footer {
+    background-color: #1f2f6b;
+    color: #ffffff;
+    padding: 15px 0;
+    text-align: center;
+}

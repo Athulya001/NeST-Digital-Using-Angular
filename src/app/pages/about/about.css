@@ -1,0 +1,17 @@
+.about-page h2 {
+  font-weight: 700;
+}
+
+.about-page p {
+  color: #444;
+  line-height: 1.8;
+}
+
+.about-page h5 {
+  color: var(--primary-color);
+}
+
+.about-page .card {
+  border-left: 4px solid var(--primary-color);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+}
